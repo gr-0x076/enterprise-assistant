@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+from typing import Dict
 
 @dataclass
 class Document:
@@ -6,4 +7,13 @@ class Document:
     source: str
     page: int
     text: str
-    metadata: dict
+    metadata: Dict
+
+@dataclass
+class Chunk:
+    id: str
+    source: str
+    page: int
+    chunk_index: int
+    text: str
+    metadata: Dict
